@@ -4,7 +4,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
 # Bot Configuration
-BOT_TOKEN = "8424175338:AAFMsg2-1IPVwGhZB9-oGWYq0O4CofTu28k"
+BOT_TOKEN = "8342527727:AAENmKDT4Db-mH7sCzrutv_Jrv5RNnXgF_s"
 
 # Enable logging
 logging.basicConfig(
@@ -536,3 +536,4 @@ def main():
 if __name__ == '__main__':
 
     main()
+
